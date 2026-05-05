@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-br from-slate-900 via-indigo-900 to-slate-800 text-white">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-6 md:px-12 py-4 bg-black/30 backdrop-blur-md">
+    <h1 class="text-2xl font-semibold text-cyan-400">SentimentAI</h1>
+
+    <div class="space-x-6 hidden md:block">
+      <a href="/" class="hover:text-cyan-400">Home</a>
+      <a href="/profile" class="hover:text-cyan-400">Profile</a>
+      <a href="/dashboard" class="hover:text-cyan-400">Dashboard</a>
+      <a href="/about" class="text-cyan-400 font-semibold">About</a>
+      <a href="/contact" class="hover:text-cyan-400">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center px-6 py-20">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">
+      About This Project 🚀
+    </h2>
+    <p class="text-gray-300 max-w-2xl mx-auto">
+      This AI-powered Social Media Sentiment Analysis system helps users understand emotions behind text using Natural Language Processing (NLP).
+    </p>
+  </section>
+
+  <!-- Info Section -->
+  <section class="grid grid-cols-1 md:grid-cols-3 gap-6 px-6 md:px-16 pb-16">
+
+    <div class="bg-slate-800 p-6 rounded-2xl text-center hover:scale-105 transition">
+      <h3 class="text-xl font-semibold mb-2">💡 Purpose</h3>
+      <p class="text-gray-400">
+        To analyze user opinions and classify them into positive, negative, or neutral sentiments.
+      </p>
+    </div>
+
+    <div class="bg-slate-800 p-6 rounded-2xl text-center hover:scale-105 transition">
+      <h3 class="text-xl font-semibold mb-2">⚙ Technology</h3>
+      <p class="text-gray-400">
+        Built using Node.js, Express, MongoDB, and Python Flask with NLP models.
+      </p>
+    </div>
+
+    <div class="bg-slate-800 p-6 rounded-2xl text-center hover:scale-105 transition">
+      <h3 class="text-xl font-semibold mb-2">🚀 Features</h3>
+      <p class="text-gray-400">
+        Real-time analysis, dashboard insights, and user history tracking.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- How It Works -->
+  <section class="px-6 md:px-16 pb-16">
+    <h3 class="text-2xl font-semibold text-center mb-8">🔍 How It Works</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
+
+      <div class="bg-slate-800 p-5 rounded-xl">
+        <p class="text-cyan-400 font-bold text-lg">1</p>
+        <p class="text-gray-300 mt-2">User enters text</p>
+      </div>
+
+      <div class="bg-slate-800 p-5 rounded-xl">
+        <p class="text-cyan-400 font-bold text-lg">2</p>
+        <p class="text-gray-300 mt-2">Backend processes data</p>
+      </div>
+
+      <div class="bg-slate-800 p-5 rounded-xl">
+        <p class="text-cyan-400 font-bold text-lg">3</p>
+        <p class="text-gray-300 mt-2">AI analyzes sentiment</p>
+      </div>
+
+      <div class="bg-slate-800 p-5 rounded-xl">
+        <p class="text-cyan-400 font-bold text-lg">4</p>
+        <p class="text-gray-300 mt-2">Result displayed instantly</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Developer Section -->
+  <section class="text-center pb-16">
+    <h3 class="text-2xl font-semibold mb-4">👨‍💻 Developer</h3>
+
+    <div class="flex flex-col items-center">
+      <img 
+        src="https://i.pravatar.cc/120" 
+        class="w-24 h-24 rounded-full border-4 border-cyan-400 mb-3"
+      />
+      <h4 class="text-lg font-semibold">Sandeep Patel</h4>
+      <p class="text-gray-400">Full Stack Developer & AI Enthusiast</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-gray-300 mt-10">
+  <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-4 gap-8">
+
+    <!-- Brand -->
+    <div>
+      <h2 class="text-2xl font-semibold text-cyan-400 mb-3">SentimentAI</h2>
+      <p class="text-sm text-gray-400">
+        Analyze social media sentiment in real-time using AI-powered technology.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-lg font-semibold mb-3">Quick Links</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="/" class="hover:text-cyan-400">Home</a></li>
+        <li><a href="/profile" class="hover:text-cyan-400">Profile</a></li>
+        <li><a href="/dashboard" class="hover:text-cyan-400">Dashboard</a></li>
+        <li><a href="/about" class="hover:text-cyan-400">About</a></li>
+      </ul>
+    </div>
+
+    <!-- Features -->
+    <div>
+      <h3 class="text-lg font-semibold mb-3">Features</h3>
+      <ul class="space-y-2 text-sm">
+        <li>Real-time Analysis</li>
+        <li>AI Sentiment Detection</li>
+        <li>History Tracking</li>
+        <li>Dashboard Insights</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <h3 class="text-lg font-semibold mb-3">Contact</h3>
+      <p class="text-sm">📧 sandeep@email.com</p>
+      <p class="text-sm">📍 India</p>
+
+      <!-- Social Icons -->
+      <div class="flex gap-4 mt-4">
+        <a href="#" class="hover:text-cyan-400">🌐</a>
+        <a href="#" class="hover:text-cyan-400">🐦</a>
+        <a href="#" class="hover:text-cyan-400">💼</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="border-t border-gray-700 text-center py-4 text-sm text-gray-500">
+    © 2026 Social Media Sentiment Analysis | Built by Sandeep Patel
+  </div>
+</footer>
+
+</body>
+</html>

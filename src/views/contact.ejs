@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-br from-slate-900 via-indigo-900 to-slate-800 text-white">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-6 md:px-12 py-4 bg-black/30 backdrop-blur-md">
+    <h1 class="text-2xl font-semibold text-cyan-400">SentimentAI</h1>
+
+    <div class="space-x-6 hidden md:block">
+      <a href="/" class="hover:text-cyan-400">Home</a>
+      <a href="/profile" class="hover:text-cyan-400">Profile</a>
+      <a href="/dashboard" class="hover:text-cyan-400">Dashboard</a>
+      <a href="/about" class="hover:text-cyan-400">About</a>
+      <a href="/contact" class="text-cyan-400 font-semibold">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="text-center px-6 py-16">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">Contact Us 📞</h2>
+    <p class="text-gray-300 max-w-xl mx-auto">
+      Have questions or feedback? Feel free to reach out to us anytime.
+    </p>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="flex justify-center px-6 pb-16">
+    <div class="w-full max-w-2xl bg-slate-800 p-8 rounded-2xl shadow-lg">
+
+      <form id="contactForm" class="space-y-5">
+
+        <!-- Name -->
+        <input 
+          type="text" 
+          id="name"
+          placeholder="Your Name"
+          class="w-full p-4 rounded-xl bg-slate-900 border border-gray-600 focus:ring-2 focus:ring-cyan-400 outline-none"
+          required
+        />
+
+        <!-- Email -->
+        <input 
+          type="email" 
+          id="email"
+          placeholder="Your Email"
+          class="w-full p-4 rounded-xl bg-slate-900 border border-gray-600 focus:ring-2 focus:ring-cyan-400 outline-none"
+          required
+        />
+
+        <!-- Message -->
+        <textarea 
+          id="message"
+          rows="5"
+          placeholder="Your Message..."
+          class="w-full p-4 rounded-xl bg-slate-900 border border-gray-600 focus:ring-2 focus:ring-cyan-400 outline-none"
+          required
+        ></textarea>
+
+        <!-- Button -->
+        <button 
+          type="submit"
+          class="w-full bg-cyan-400 text-black font-semibold py-3 rounded-xl hover:bg-cyan-300 transition"
+        >
+          Send Message
+        </button>
+
+      </form>
+
+      <!-- Success Message -->
+      <p id="successMsg" class="text-green-400 mt-4 hidden">
+        ✅ Message sent successfully!
+      </p>
+
+    </div>
+  </section>
+
+  <!-- Contact Info -->
+  <section class="grid grid-cols-1 md:grid-cols-3 gap-6 px-6 md:px-16 pb-16 text-center">
+
+    <div class="bg-slate-800 p-6 rounded-xl">
+      <h3 class="text-lg font-semibold mb-2">📧 Email</h3>
+      <p class="text-gray-400">sandeep@email.com</p>
+    </div>
+
+    <div class="bg-slate-800 p-6 rounded-xl">
+      <h3 class="text-lg font-semibold mb-2">📍 Location</h3>
+      <p class="text-gray-400">India</p>
+    </div>
+
+    <div class="bg-slate-800 p-6 rounded-xl">
+      <h3 class="text-lg font-semibold mb-2">🌐 Social</h3>
+      <p class="text-gray-400">LinkedIn | Twitter</p>
+    </div>
+
+  </section>
+
+ <footer class="bg-slate-900 text-gray-300 mt-10">
+  <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-4 gap-8">
+
+    <!-- Brand -->
+    <div>
+      <h2 class="text-2xl font-semibold text-cyan-400 mb-3">SentimentAI</h2>
+      <p class="text-sm text-gray-400">
+        Analyze social media sentiment in real-time using AI-powered technology.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-lg font-semibold mb-3">Quick Links</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="/" class="hover:text-cyan-400">Home</a></li>
+        <li><a href="/profile" class="hover:text-cyan-400">Profile</a></li>
+        <li><a href="/dashboard" class="hover:text-cyan-400">Dashboard</a></li>
+        <li><a href="/about" class="hover:text-cyan-400">About</a></li>
+      </ul>
+    </div>
+
+    <!-- Features -->
+    <div>
+      <h3 class="text-lg font-semibold mb-3">Features</h3>
+      <ul class="space-y-2 text-sm">
+        <li>Real-time Analysis</li>
+        <li>AI Sentiment Detection</li>
+        <li>History Tracking</li>
+        <li>Dashboard Insights</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <h3 class="text-lg font-semibold mb-3">Contact</h3>
+      <p class="text-sm">📧 sandeep@email.com</p>
+      <p class="text-sm">📍 India</p>
+
+      <!-- Social Icons -->
+      <div class="flex gap-4 mt-4">
+        <a href="#" class="hover:text-cyan-400">🌐</a>
+        <a href="#" class="hover:text-cyan-400">🐦</a>
+        <a href="#" class="hover:text-cyan-400">💼</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="border-t border-gray-700 text-center py-4 text-sm text-gray-500">
+    © 2026 Social Media Sentiment Analysis | Built by Sandeep Patel
+  </div>
+</footer>
+
+
+
+  <!-- Script -->
+  <script>
+    const form = document.getElementById("contactForm");
+    const successMsg = document.getElementById("successMsg");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      // Simulate success
+      successMsg.classList.remove("hidden");
+
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>
